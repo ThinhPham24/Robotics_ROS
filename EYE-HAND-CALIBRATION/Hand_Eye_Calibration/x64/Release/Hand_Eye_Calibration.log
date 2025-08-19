@@ -1,0 +1,18 @@
+﻿  Hand_Eye_Calibration.cpp
+D:\WIN_DATA_2024\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(29,13): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\WIN_DATA_2024\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(32,16): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\WIN_DATA_2024\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(36,16): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\WIN_DATA_2024\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(39,16): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\WIN_DATA_2024\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(40,16): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\WIN_DATA_2024\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(43,22): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\WIN_DATA_2024\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(44,22): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\WIN_DATA_2024\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(82,13): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\WIN_DATA_2024\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(83,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\WIN_DATA_2024\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(84,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\WIN_DATA_2024\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\Hand_Eye_Calibration.cpp(148,8): warning C4244: 'initializing': conversion from 'Eigen::Index' to 'int', possible loss of data
+  Generating code
+  8 of 2423 functions ( 0.3%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    44 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  Hand_Eye_Calibration.vcxproj -> D:\WIN_DATA_2024\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\x64\Release\Hand_Eye_Calibration.exe

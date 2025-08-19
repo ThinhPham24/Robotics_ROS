@@ -1,0 +1,51 @@
+﻿  det.cpp
+  eig.cpp
+  Hand_Eye_Calibration.cpp
+F:\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(25,13): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+F:\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(28,16): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+F:\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(32,16): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+F:\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(35,16): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+F:\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(36,16): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+F:\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(39,22): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+F:\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(40,22): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+F:\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(82,28): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+F:\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(83,27): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+F:\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\transformlib.h(84,28): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+F:\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\Hand_Eye_Calibration\Hand_Eye_Calibration.cpp(148,8): warning C4244: 'initializing': conversion from 'Eigen::Index' to 'int', possible loss of data
+  LargeSO3.cpp
+  LogSO3.cpp
+  minOrMax.cpp
+  norm.cpp
+  pinv.cpp
+  rtGetInf.cpp
+  rtGetNaN.cpp
+  rt_nonfinite.cpp
+  solveAXYB.cpp
+  solveAXYB_data.cpp
+  solveAXYB_initialize.cpp
+  solveAXYB_rtwutil.cpp
+  solveAXYB_terminate.cpp
+  solvePQProblem.cpp
+  sqrt.cpp
+  stdafx.cpp
+  svd.cpp
+  Generating Code...
+  Compiling...
+  svd1.cpp
+  xaxpy.cpp
+  xdhseqr.cpp
+  xdlanv2.cpp
+  xdotc.cpp
+  xnrm2.cpp
+  xrot.cpp
+  xrotg.cpp
+  xswap.cpp
+  xzggev.cpp
+  xzhgeqz.cpp
+  xzlarf.cpp
+  xzlarfg.cpp
+  xzlartg.cpp
+  xztgevc.cpp
+  Generating Code...
+eig.obj : error LNK2019: unresolved external symbol "void __cdecl coder::schur(double * const,double * const)" (?schur@coder@@YAXQEAN0@Z) referenced in function "void __cdecl coder::eig(double const * const,struct creal_T * const,struct creal_T * const)" (?eig@coder@@YAXQEBNQEAUcreal_T@@1@Z)
+F:\PostDoc\Hand_Eye_3D\Test_Cpp\Hand_Eye_Calibration_Adv\x64\Debug\Hand_Eye_Calibration.exe : fatal error LNK1120: 1 unresolved externals
